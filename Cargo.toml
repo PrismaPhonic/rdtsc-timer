@@ -1,0 +1,10 @@
+[workspace]
+resolver = "3"
+members = [
+    "rdtsc-timer",
+    "timer-macros",
+]
+
+[workspace.dependencies]
+rdtsc-timer = { path = "rdtsc-timer" }
+timer-macros = { path = "timer-macros" }
